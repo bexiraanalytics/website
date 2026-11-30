@@ -288,6 +288,8 @@
 .bx-card li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:1px;background:currentColor}
 .bx-price{font-family:'Manrope',sans-serif;font-size:1.9rem;font-weight:800;line-height:1.1;color:#171918;margin:auto 0 4px;padding-top:6px;font-variant-numeric:tabular-nums}
 .bx-price .from{display:block;font-family:'DM Sans',sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#5f635d;margin-bottom:2px}
+.bx-price .was{font-family:'DM Sans',sans-serif;font-size:.95rem;font-weight:500;color:#8b8e86;text-decoration:line-through;margin-left:8px}
+.bx-card--featured .bx-price .was{color:#9a9d96}
 .bx-price .per{font-family:'DM Sans',sans-serif;font-size:.9rem;font-weight:600}
 .bx-price .usd{font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:500;color:#5f635d}
 .bx-time{margin:0 0 2px;font-size:.9rem;font-weight:600}
